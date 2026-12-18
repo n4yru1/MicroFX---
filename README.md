@@ -12,5 +12,8 @@ Traitement de la voix en temps réel pour Windows (64 bits) : votre micro passe 
 
 Vérification du fichier (SHA-256) : `4d01654dbd2d4cd8e7541fee0ff7990bf946495a8f3b8409dbf74a7288ba7d48`
 
+## Sécurité
+Analyse [VirusTotal](https://www.virustotal.com/gui/file/4d01654dbd2d4cd8e7541fee0ff7990bf946495a8f3b8409dbf74a7288ba7d48) de ce fichier, le 18/12/2026 : aucune détection par les antivirus consultés. L'avertissement de Windows vient de l'absence de signature.
+
 ## Licence
 Logiciel propriétaire, gratuit à l'usage : voir [LICENCE.txt](LICENCE.txt). Les licences des composants tiers sont installées avec l'application.
