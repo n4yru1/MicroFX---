@@ -1,0 +1,27 @@
+﻿MicroFX - Conditions d'utilisation
+Copyright (c) 2026 Zem-Micro. Tous droits réservés.
+
+En installant ou en utilisant MicroFX, vous acceptez les conditions suivantes.
+
+1. Droit d'utilisation
+Vous pouvez installer et utiliser gratuitement MicroFX sur vos ordinateurs, pour un usage personnel ou professionnel. Vos enregistrements et diffusions réalisés avec MicroFX vous appartiennent.
+
+2. Restrictions
+Sans autorisation écrite, vous ne pouvez pas redistribuer, vendre, louer ou modifier MicroFX, ni le décompiler, sauf dans les cas permis par la loi ou par l'article 3.
+
+3. Composants tiers
+MicroFX contient des composants tiers, soumis à leurs propres licences, fournies dans le dossier « licenses » de l'installation. Ces licences prévalent pour ces composants.
+La bibliothèque pystray est sous licence LGPL v3. Vous pouvez la modifier et remplacer les fichiers du dossier « _internal\pystray » par votre version. La modification de MicroFX pour votre propre usage et la rétro-ingénierie nécessaires à la mise au point de ces modifications sont autorisées.
+VB-Cable et les autres logiciels tiers nécessaires ou conseillés ne sont pas fournis et ont leurs propres conditions.
+
+4. Données
+MicroFX traite le son sur votre ordinateur. Il n'envoie ni audio ni donnée personnelle. Les réglages sont enregistrés localement.
+
+5. Absence de garantie
+MicroFX est fourni « en l'état », sans garantie, dans les limites permises par la loi. Vérifiez vos niveaux d'écoute avant utilisation : un réglage inadapté peut produire un son très fort.
+
+6. Responsabilité
+Dans les limites permises par la loi, l'auteur n'est pas responsable des dommages résultant de l'utilisation de MicroFX. Rien dans ces conditions ne limite les droits que la loi vous accorde en tant que consommateur.
+
+7. Fin
+Ces droits prennent fin si vous ne respectez pas ces conditions. Vous devez alors désinstaller MicroFX.
